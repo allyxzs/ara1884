@@ -1,0 +1,46 @@
+{
+  "entries": [
+    {
+      "date": "2026-11-02",
+      "place": "Lisbon",
+      "category": "lodging",
+      "expense": 84,
+      "rating": 5
+    },
+    {
+      "date": "2026-11-03",
+      "place": "Lisbon",
+      "category": "food",
+      "expense": 46,
+      "rating": 5
+    },
+    {
+      "date": "2026-11-05",
+      "place": "Porto",
+      "category": "transport",
+      "expense": 38,
+      "rating": 4
+    },
+    {
+      "date": "2026-11-06",
+      "place": "Porto",
+      "category": "culture",
+      "expense": 22,
+      "rating": 5
+    },
+    {
+      "date": "2026-11-09",
+      "place": "Coimbra",
+      "category": "food",
+      "expense": 31,
+      "rating": 4
+    },
+    {
+      "date": "2026-11-12",
+      "place": "Lisbon",
+      "category": "culture",
+      "expense": 18,
+      "rating": 5
+    }
+  ]
+}
